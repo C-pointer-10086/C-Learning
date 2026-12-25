@@ -38,4 +38,4 @@ I am a Grade 8 student from China (Class of 2026). This repository contains my C
 - 终端：Termux
 - 编译器：clang
 - 编辑器：nano
-- 构建：CMake + make
+- 构建  ：CMake + make

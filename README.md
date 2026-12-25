@@ -1,33 +1,41 @@
 # C-Learning
 
-C code written by a Chinese beginner while learning.  
-*(一名中国初学者的 C 语言学习代码仓库。)*
+[English](#english) | [中文](#中文)
 
-## 👋 About Me / 关于我
+---
 
-I am a Grade 8 student from China (Class of 2026) and currently a beginner in C programming.  
-*(我是一名来自中国的初二（2026届）学生，目前是 C 语言初学者。)*
+## English
 
-## 🛠️ Development Environment / 开发环境
+C code written by a Chinese beginner while learning.
 
-This project is coded and compiled entirely on a Lenovo TB-X804f Android tablet device:  
-*(本项目完全在联想 TB-X804f 安卓平板上完成编写和编译：)*
+I am a Grade 8 student from China (Class of 2026). This repository contains my C learning projects and experiments.
 
-*   **Terminal (终端):** Termux
-*   **Compiler (编译器):** clang
-*   **Editor (编辑器):** nano
+### Repositories
+- **[C-Learning](https://github.com/C-pointer-10086/C-Learning)**: main learning projects
+- **[C-Learning-2](https://github.com/C-pointer-10086/C-Learning-2)**: test demos and experiments
 
-## 🌐 Language Versions / 语言版本
+### Development Environment
+- Device: Lenovo TB-X804F Android tablet
+- Terminal: Termux
+- Compiler: clang
+- Editor: nano
+- Build: CMake + make
 
-This repository provides both Chinese and English versions of the source code:  
-*(本仓库提供中英双语的源代码版本：)*
+---
 
-*   **Chinese version (中文版):** `main.c`
-*   **English version (英文版):** `main_en.c`
+## 中文
 
-## 🔗 Related Repositories / 相关仓库
+一名中国初二学生自学 C 语言时写的代码仓库。
 
-Looking for my test demos? Check out my other repository:  
-*(想看我的测试 Demo？欢迎查看我的另一个仓库：)*
+我来自安徽，目前在读初二。这里主要存放我的 C 语言学习项目和实验代码。
 
-👉 **[C-Learning-2](https://github.com/C-pointer-10086/C-Learning-2)**
+### 仓库
+- **[C-Learning](https://gitee.com/C-pointer-10086/C-Learning)**：主要学习项目
+- **[C-Learning-2](https://gitee.com/C-pointer-10086/C-Learning-2)**：测试 Demo 与实验代码
+
+### 开发环境
+- 设备：联想 TB-X804F 安卓平板
+- 终端：Termux
+- 编译器：clang
+- 编辑器：nano
+- 构建：CMake + make
